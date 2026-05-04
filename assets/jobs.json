@@ -1,0 +1,164 @@
+{
+  "jobs": [
+    {
+      "title": "Frontend Developer",
+      "company": "Zoho",
+      "salary": "₹8,00,000",
+      "type": "Full-Time",
+      "location": "Remote",
+      "description": "Develop responsive web interfaces using React and modern CSS. Work with backend teams to integrate APIs."
+    },
+    {
+      "title": "Flutter Developer",
+      "company": "TCS",
+      "salary": "₹6,50,000",
+      "type": "Full-Time",
+      "location": "Remote",
+      "description": "Build cross-platform mobile apps using Flutter. Ensure performance and UI consistency across devices."
+    },
+    {
+      "title": "UI/UX Designer",
+      "company": "Wipro",
+      "salary": "₹5,50,000",
+      "type": "Full-Time",
+      "location": "Remote",
+      "description": "Design user-friendly interfaces and improve user experience through research and prototyping."
+    },
+    {
+      "title": "Digital Marketing Executive",
+      "company": "Flipkart",
+      "salary": "₹7,00,000",
+      "type": "Full-Time",
+      "location": "Remote",
+      "description": "Manage online marketing campaigns, SEO, and social media presence to increase brand visibility."
+    },
+    {
+      "title": "Backend Developer",
+      "company": "Infosys",
+      "salary": "₹9,00,000",
+      "type": "Full-Time",
+      "location": "Remote",
+      "description": "Build and maintain server-side logic, APIs, and databases for scalable applications."
+    },
+    {
+      "title": "Data Analyst",
+      "company": "Accenture",
+      "salary": "₹8,50,000",
+      "type": "Full-Time",
+      "location": "Remote",
+      "description": "Analyze datasets, generate insights, and create dashboards for business decision-making."
+    },
+    {
+      "title": "Full Stack Developer",
+      "company": "HCLTech",
+      "salary": "₹10,00,000",
+      "type": "Full-Time",
+      "location": "Remote",
+      "description": "Work on both frontend and backend technologies to build complete web applications."
+    },
+    {
+      "title": "Android Developer",
+      "company": "Samsung",
+      "salary": "₹9,50,000",
+      "type": "Full-Time",
+      "location": "On-Site",
+      "description": "Develop and maintain Android applications. Collaborate with design and product teams."
+    },
+    {
+      "title": "DevOps Engineer",
+      "company": "IBM",
+      "salary": "₹11,00,000",
+      "type": "Full-Time",
+      "location": "On-Site",
+      "description": "Manage CI/CD pipelines, cloud infrastructure, and deployment automation using Docker and Kubernetes."
+    },
+    {
+      "title": "Cloud Engineer",
+      "company": "Microsoft",
+      "salary": "₹12,00,000",
+      "type": "Full-Time",
+      "location": "On-Site",
+      "description": "Design and manage cloud solutions on Azure. Ensure high availability and security of cloud services."
+    },
+    {
+      "title": "QA Engineer",
+      "company": "Cognizant",
+      "salary": "₹6,00,000",
+      "type": "Full-Time",
+      "location": "On-Site",
+      "description": "Write and execute test cases for web and mobile applications. Report bugs and ensure product quality."
+    },
+    {
+      "title": "Machine Learning Engineer",
+      "company": "Google",
+      "salary": "₹14,00,000",
+      "type": "Full-Time",
+      "location": "On-Site",
+      "description": "Build and deploy ML models for real-world problems. Work with large datasets and Python frameworks."
+    },
+    {
+      "title": "Content Writer",
+      "company": "Byju's",
+      "salary": "₹4,00,000",
+      "type": "Part-Time",
+      "location": "Remote",
+      "description": "Write engaging blogs and educational content. Optimize content for SEO and readability."
+    },
+    {
+      "title": "Customer Support Executive",
+      "company": "Amazon",
+      "salary": "₹3,50,000",
+      "type": "Part-Time",
+      "location": "Remote",
+      "description": "Handle customer queries through chat or calls and provide quick resolutions."
+    },
+    {
+      "title": "Graphic Designer",
+      "company": "Canva",
+      "salary": "₹5,00,000",
+      "type": "Part-Time",
+      "location": "Remote",
+      "description": "Design social media creatives, banners, and branding materials using design tools."
+    },
+    {
+      "title": "Social Media Manager",
+      "company": "Swiggy",
+      "salary": "₹4,50,000",
+      "type": "Part-Time",
+      "location": "Remote",
+      "description": "Create and schedule social media posts. Engage with followers and track performance metrics."
+    },
+    {
+      "title": "Video Editor",
+      "company": "YouTube",
+      "salary": "₹4,00,000",
+      "type": "Part-Time",
+      "location": "Remote",
+      "description": "Edit and produce video content for digital platforms. Work with creative teams on storytelling."
+    },
+    {
+      "title": "Data Entry Operator",
+      "company": "Reliance",
+      "salary": "₹2,50,000",
+      "type": "Part-Time",
+      "location": "On-Site",
+      "description": "Enter and manage data records accurately in company systems. Ensure data quality and consistency."
+    },
+    {
+      "title": "HR Recruiter",
+      "company": "Naukri",
+      "salary": "₹3,80,000",
+      "type": "Part-Time",
+      "location": "On-Site",
+      "description": "Source and screen candidates for open positions. Coordinate interviews and manage job postings."
+    },
+    {
+      "title": "React Native Developer",
+      "company": "Paytm",
+      "salary": "₹8,00,000",
+      "type": "Full-Time",
+      "location": "On-Site",
+      "description": "Build and maintain mobile apps using React Native for both iOS and Android platforms."
+    }
+  ]
+}
